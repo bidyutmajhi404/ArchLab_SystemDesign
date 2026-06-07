@@ -1,0 +1,26 @@
+{
+  "name": "archlab",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace @archlab/web run dev",
+    "build": "npm --workspace @archlab/web run build",
+    "typecheck": "tsc --noEmit -p apps/web/tsconfig.json && tsc --noEmit -p packages/schemas/tsconfig.json && tsc --noEmit -p packages/component-specs/tsconfig.json && tsc --noEmit -p packages/topology/tsconfig.json && tsc --noEmit -p packages/policy/tsconfig.json",
+    "test": "vitest run",
+    "lint": "npm --workspace @archlab/web run lint"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}

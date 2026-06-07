@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@archlab/schemas": ["packages/schemas/src/index.ts"],
+      "@archlab/component-specs": ["packages/component-specs/src/index.ts"],
+      "@archlab/topology": ["packages/topology/src/index.ts"],
+      "@archlab/policy": ["packages/policy/src/index.ts"]
+    }
+  }
+}
